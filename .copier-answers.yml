@@ -1,0 +1,10 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 8e9bd0d
+_src_path: python-template/
+anaconda_user: freckles
+email: markus@frkl.dev
+full_name: Markus Binsteiner
+github_user: makkus
+project_license: Apache-2.0
+project_name: precommit_test
+project_short_description: Python project to test pre-commit issues with Python 3.13
